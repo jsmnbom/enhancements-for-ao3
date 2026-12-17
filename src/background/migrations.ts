@@ -116,7 +116,7 @@ export async function migrate() {
   }
 
   // 0.5.4 had a bug where tag filters were not being migrated correctly
-  // https://github.com/jsmnbom/ao3-enhancements/issues/75
+  // https://github.com/jsmnbom/enhancements-for-ao3/issues/75
   // Unfortunately the code deleted the old filters so we can't fix it now
   // But we can clean up the options so that the rest of the code at least will work again
   if (typeof data['option.hideTags'] === 'object' && Array.isArray(data['option.hideTags'].filters) && data['option.hideTags'].filters.length > 0) {

@@ -63,7 +63,7 @@ async function startExport({ keyPrefix, fileSuffix }: typeof EXPORT_VARIANTS[num
     items = objectMap(items, (k, v) => k.startsWith(keyPrefix) ? [k, v] as [any, any] : undefined)
   const now = new Date()
   const time = `${now.toISOString().slice(0, 10)}_${now.toISOString().slice(11, 19).replace(/:/g, '-')}`
-  const name = `AO3-Enhancements${fileSuffix}_${time}.json`
+  const name = `Enhancements-for-AO3${fileSuffix}_${time}.json`
   const blob = new Blob([JSON.stringify(items, null, 2)], {
     type: 'application/json',
   })

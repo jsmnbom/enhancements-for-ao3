@@ -1,5 +1,7 @@
 Adds various configurable tweaks and enhancements to the fanfiction website ArchiveOfOurOwn.org.
 
+This is an unofficial, fan-made extension. It is not affiliated with nor endorsed by the Archive of Our Own (AO3) or the Organization for Transformative Works (OTW).
+
 Current enhancements/features:
 
 - Improves blurb (work) stats:
@@ -22,6 +24,6 @@ Furthermore i strive to make the addon at least as accessible as AO3 itself.
 Please do report an issue if that is not the case.
 
 Most of these features are disabled by default.
-After installation go to ArchiveOfOurOwn.org and click the new menu button “AO3 Enhancements Options” to go to the options screen.
+After installation go to ArchiveOfOurOwn.org and click the new menu button “Enhancements for AO3 Options” to go to the options screen.
 
 No data is ever sent to any servers except AO3, everything is stored in your browser.

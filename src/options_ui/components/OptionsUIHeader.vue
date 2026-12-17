@@ -9,7 +9,7 @@ const { nav } = useNav()
     <span bg="default" text="primary" flex="~ row items-center" px="2 sm:4" h-13>
       <Icon i-ao3e-icon h-10 w-10 pr-2 />
       <span text="lg sm:xl md:2xl" lh="4" font="serif">
-        AO3 Enhancements Options
+        Enhancements for AO3 Options
       </span>
     </span>
     <nav

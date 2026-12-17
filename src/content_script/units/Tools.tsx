@@ -29,7 +29,7 @@ export class Tools extends Unit {
           data-toggle="dropdown"
         >
           <Icon />
-          <span>AO3 Enhancements</span>
+          <span>Enhancements for AO3</span>
         </a>
         <ul class="dropdown-menu menu" role="menu"></ul>
       </li>

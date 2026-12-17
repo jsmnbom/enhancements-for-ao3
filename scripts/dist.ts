@@ -17,7 +17,7 @@ await gitArchive()
 
 async function webExtDist(browser: 'firefox' | 'chrome') {
   const raw = await webExtBuild(`scripts/web-ext.${browser}.mjs`)
-  await $`mv ${raw} ${dirname(raw)}/ao3-enhancements_${browser}_${parsed?.version}${extname(raw)}`
+  await $`mv ${raw} ${dirname(raw)}/enhancements-for-ao3_${browser}_${parsed?.version}${extname(raw)}`
 }
 
 async function webExtBuild(config: string) {
@@ -33,5 +33,5 @@ async function webExtBuild(config: string) {
 
 async function gitArchive() {
   await $`mkdir -p dist/artifacts/source`
-  await $`git archive --format=zip --output=dist/artifacts/source/ao3-enhancements_source_${parsed?.version}.zip HEAD`
+  await $`git archive --format=zip --output=dist/artifacts/source/enhancements-for-ao3_source_${parsed?.version}.zip HEAD`
 }

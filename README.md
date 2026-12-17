@@ -1,6 +1,8 @@
-# AO3 Enhancements
+# Enhancements for AO3
 
 This is a browser addon which adds various configurable tweaks and enhancements to the fanfiction website [ArchiveOfOurOwn.org](https://archiveofourown.org).
+
+> **Disclaimer:** Enhancements for AO3 is an unofficial, fan-made project. It is not affiliated with nor endorsed by the Archive of Our Own (AO3) or the Organization for Transformative Works (OTW).
 
 ## Installation
 
@@ -11,7 +13,7 @@ The Chrome version should also work in Opera (using [this](https://addons.opera.
 
 ### Development builds
 
-There is also [development builds available](https://github.com/jsmnbom/ao3-enhancements/releases). See [Installing pre-releases](https://github.com/jsmnbom/ao3-enhancements/wiki/Installing-prereleases) on how to install them.
+There is also [development builds available](https://github.com/jsmnbom/enhancements-for-ao3/releases). See [Installing pre-releases](https://github.com/jsmnbom/enhancements-for-ao3/wiki/Installing-prereleases) on how to install them.
 
 ## Current enhancements/features (as of v0.6.0)
 
@@ -33,7 +35,7 @@ There is also [development builds available](https://github.com/jsmnbom/ao3-enha
 
 Furthermore I strive to make the addon at least as accessible as AO3 itself. Please do report an issue if that is not the case.
 
-Most of these features are disabled by default. After installation go to [ArchiveOfOurOwn.org](https://archiveofourown.org) and click the new menu button _"AO3 Enhancements Options"_ to go to the options screen.
+Most of these features are disabled by default. After installation go to [ArchiveOfOurOwn.org](https://archiveofourown.org) and click the new menu button _"Enhancements for AO3 Options"_ to go to the options screen.
 
 ## Screenshots
 
@@ -62,7 +64,6 @@ Alternatively use `pnpm run build:prod:firefox` (will compile src/ to build/fire
 
 ## Thanks to
 
-The icon is a combination of the AO3 logo (svg version from IconFinder), and the Gear icon from the Octicons pack by Github.
 The options page background is CC-BY-4.0 by [Hero Patterns](http://www.heropatterns.com/).
 
 This addon is inspired by various userscripts that i used to use to make the AO3 experience better:
