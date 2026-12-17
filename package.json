@@ -1,7 +1,7 @@
 {
   "name": "enhancements-for-ao3",
   "type": "module",
-  "version": "0.7.0",
+  "version": "0.7.1",
   "private": true,
   "description": "Various tweaks and enhancements for ArchiveOfOurOwn.org",
   "author": "jsmnbom",
