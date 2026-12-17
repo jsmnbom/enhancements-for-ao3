@@ -24,7 +24,7 @@ const [DefineBox, Box] = createReusableTemplate<{ value: string, label: string }
     flex="~ col items-center gap-2 sm:row!"
   >
     <Box value="inherit" label="Use theme from AO3">
-      <Icon i-ao3e-ao3 text="2xl" label="AO3" />
+      <span>Site</span>
     </Box>
     <Box value="light" label="Always use light theme">
       <span>Light</span>

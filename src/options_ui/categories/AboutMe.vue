@@ -22,7 +22,7 @@
     <OptionDivider />
     <OptionRow
       title="Preferred theme"
-      subtitle="Used for AO3 Enhancement pages only; AO3 option is based on your current site skin"
+      subtitle="Used for Enhancements for AO3 pages only; AO3 option is based on your current site skin"
     >
       <OptionTheme />
     </OptionRow>

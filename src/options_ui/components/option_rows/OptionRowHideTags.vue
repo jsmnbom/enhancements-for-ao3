@@ -38,7 +38,7 @@ OptionRowHideTagsContext.provide({
           </h2>
           <div flex="~ col gap-2">
             <p>
-              Note that AO3 enhancements currently has no way to properly resolve <ArchiveLink path="/faq/tags#canonicalhow">wrangled tags</ArchiveLink>.
+              Note that Enhancements for AO3 currently has no way to properly resolve <ArchiveLink path="/faq/tags#canonicalhow">wrangled tags</ArchiveLink>.
               You may need to add multiple variants of the "same" tag.
             </p>
             <p>
